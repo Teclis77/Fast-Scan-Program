@@ -962,10 +962,14 @@ ss lissajous_ss {
 			for (i = 0; i < num_mot; i++) {
 				motor_status[i]=1;
 				pvPut(motor_status[i],SYNC);
+				strcpy(motor_caller[i], "None");
+				pvPut(motor_caller[i],SYNC);
 			}
 			for (i = 0; i < num_det; i++) {
 				detector_status[i]=1;
 				pvPut(detector_status[i],SYNC);
+				strcpy(detector_caller[i], "None");
+				pvPut(detector_caller[i],SYNC);
 			}
 			printf("\n****************\n");
 			printf("*** End Scan ***\n");
@@ -992,10 +996,14 @@ ss lissajous_ss {
 			for (i = 0; i < num_mot; i++) {
 				motor_status[i]=1;
 				pvPut(motor_status[i],SYNC);
+				strcpy(motor_caller[i], "None");
+				pvPut(motor_caller[i],SYNC);
 			}
 			for (i = 0; i < num_det; i++) {
 				detector_status[i]=1;
 				pvPut(detector_status[i],SYNC);
+				strcpy(detector_caller[i], "None");
+				pvPut(detector_caller[i],SYNC);
 			}
 			printf("rasterScan: Cleaning up after abort\n");
 			scan_busy=1;

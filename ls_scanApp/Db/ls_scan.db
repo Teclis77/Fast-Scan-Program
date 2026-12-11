@@ -225,10 +225,10 @@ record(subArray, $(user):motor) {
 #	List Motor Commands
 record(waveform, $(user):motor_command) {
 	field(DESC, "List Motor Command")
-	field(NELM, "7")
+	field(NELM, "8")
 	field(FTVL, "STRING")
-#	field(INP, [setmr,setma,reqmoving,moving,reqpos,pos,busy])
-	field(INP, [setmr,setma,ask_request,moving,reqpos,pos,busy])
+	field(INP, [setmr,setma,ask_request,moving,reqpos,pos,busy,caller])
+#	field(INP, [setmr,setma,ask_request,moving,reqpos,pos,busy])
 }
 #####
 #	Definition Detector
@@ -243,9 +243,10 @@ record(subArray, $(user):detector) {
 #	List Detector Commands
 record(waveform, $(user):detector_command) {
 	field(DESC, "List Detector Command")
-	field(NELM, "9")
+	field(NELM, "10")
 	field(FTVL, "STRING")
-	field(INP, [reqstart,reqdata,data,reqready,ready,type,busy,dataout,filepath])
+	field(INP, [reqstart,reqdata,data,reqready,ready,type,busy,dataout,filepath,caller])
+#	field(INP, [reqstart,reqdata,data,reqready,ready,type,busy,dataout,filepath])
 }
 #####
 #	Out for Control
